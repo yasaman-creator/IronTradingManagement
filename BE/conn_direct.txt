@@ -1,0 +1,2 @@
+# Connection string removed for security reasons.
+# Please configure your own MySQL connection in config.py

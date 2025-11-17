@@ -1,0 +1,5 @@
+Dashboard_BUTTON=("A iranian sans", 17)
+SECONDARY_BUTTON=("A iranian sans", 14)
+ROUT_FONT=("A iranian sans", 12)
+TITLE_FONT=("A iranian sans", 22, "bold")
+POPUP_FONT=("A iranian sans", 14)
